@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPS Divina Misericordia | Medicina Especializada</title>
+    <link rel="shortcut icon" href="Img/Favicon.png" type="image/x-icon">
+    <link rel="shortcut icon" href="Img/ips.png" type="image/x-icon">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Estilos CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+
+</head>
+<body>
+
+    <!-- Pantalla de carga: fondo blanco + bolita azul que “respira” -->
+    <div id="carga-inicio" class="overlay-carga-inicio" aria-live="polite">
+        <div class="bolita-azul"></div>
+    </div>
+
+    <!-- CABECERA -->
+    <header id="main-nav">
+        <nav class="nav-pill">
+            <div class="logo-box">
+                <a href="#" style="display: block;">
+                <img src="Img/ips.png" alt="IPS Divina Misericordia">
+                </a>
+            </div>
+            <a href="https://wa.me/573232860627" target="_blank" rel="noopener noreferrer" class="btn-cta nav-cta-btn">Agendar Cita</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li class="nav-item"><a href="index.html">Inicio</a></li>
+                <li class="nav-item"><a href="nosotros.html">Nosotros</a></li>
+                <li class="nav-item"><a href="especialidades.html">Especialidades</a></li>
+                <li class="nav-item"><a href="sedes.html">Sede</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- CARRUSEL HERO -->
+    <section class="hero-carousel">
+        <div class="carousel-inner">
+            <div class="slide active">
+                <img src="Img/Frente.jpg" class="slide-img">
+                <div class="slide-content"><h1>Cuidamos tu salud <br> con Amor Divino</h1></div>
+            </div>
+            <div class="slide">
+                <img src="Img/Recep1.jpeg" class="slide-img">
+                <div class="slide-content"><h1>Excelencia Médica <br> a su Alcance</h1></div>
+            </div>
+            <div class="slide">
+                <img src="Img/Recep2.jpeg" class="slide-img">
+                <div class="slide-content"><h1>Atención Integral <br> para tu Bienestar</h1></div>
+            </div>
+            <div class="slide">
+                <img src="Img/Adm%203.jpeg" class="slide-img" alt="Comprometidos con tu Salud">
+                <div class="slide-content"><h1>Comprometidos <br> con tu Salud</h1></div>
+            </div>
+        </div>
+        <div class="carousel-dots">
+            <div class="dot active" onclick="currentSlide(0)"></div>
+            <div class="dot" onclick="currentSlide(1)"></div>
+            <div class="dot" onclick="currentSlide(2)"></div>
+            <div class="dot" onclick="currentSlide(3)"></div>
+        </div>
+    </section>
+
+    <!-- BARRA DE CARACTERÍSTICAS FLOTANTE ENTRE SECCIONES -->
+    <section class="feature-bar-cards-flotante animate-fade-up">
+        <div class="feature-bar-cards-inner">
+            <div class="feature-card card1">
+                <div class="icono"><i class="fa-solid fa-notes-medical"></i></div>
+                <div class="titulo">Atención Personalizada</div>
+                <div class="desc">Cuidado individualizado para cada paciente, garantizando un trato humano y cercano.</div>
+            </div>
+            <div class="feature-card card2">
+                <div class="icono"><i class="fa-solid fa-stethoscope"></i></div>
+                <div class="titulo">Tecnología Avanzada</div>
+                <div class="desc">Equipos de vanguardia y tecnología innovadora para diagnósticos precisos.</div>
+            </div>
+            <div class="feature-card card3">
+                <div class="icono"><i class="fa-solid fa-user-nurse"></i></div>
+                <div class="titulo">Equipo Especializado</div>
+                <div class="desc">Profesionales altamente calificados comprometidos con tu bienestar y salud.</div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- NUEVA SECCIÓN COMPROMISO (COLLAGE) -->
+    <section class="collage-section-wrapper animate-fade">
+        <div class="collage-container">
+            <div class="collage-gallery">
+                <div class="collage-hero-wrap">
+                    <!-- Puntos verdes detrás de la imagen (no afectan layout) -->
+                    <svg class="collage-dots" viewBox="0 0 120 50" aria-hidden="true">
+                        <circle cx="15" cy="38" r="3" fill="#0a2522" opacity="0.5"/>
+                        <circle cx="28" cy="42" r="2.5" fill="#0a2522" opacity="0.55"/>
+                        <circle cx="22" cy="32" r="2" fill="#0a2522" opacity="0.45"/>
+                        <circle cx="38" cy="36" r="2.5" fill="#0a2522" opacity="0.5"/>
+                        <circle cx="32" cy="45" r="2" fill="#0a2522" opacity="0.4"/>
+                        <circle cx="48" cy="40" r="2.5" fill="#0a2522" opacity="0.5"/>
+                        <circle cx="42" cy="30" r="2" fill="#0a2522" opacity="0.45"/>
+                        <circle cx="55" cy="35" r="2.5" fill="#0a2522" opacity="0.45"/>
+                        <circle cx="62" cy="42" r="2" fill="#0a2522" opacity="0.5"/>
+                        <circle cx="72" cy="38" r="2.5" fill="#0a2522" opacity="0.4"/>
+                        <circle cx="85" cy="35" r="2" fill="#0a2522" opacity="0.45"/>
+                        <circle cx="95" cy="40" r="2.5" fill="#0a2522" opacity="0.5"/>
+                        <circle cx="108" cy="36" r="2" fill="#0a2522" opacity="0.45"/>
+                    </svg>
+                    <div class="collage-hero">
+                        <img src="Img/Recep1.jpeg" alt="Recepción IPS Divina Misericordia">
+                    </div>
+                </div>
+                <div class="collage-stack">
+                    <div class="collage-card">
+                        <img src="Img/Recep2.jpeg" alt="Atención IPS Divina Misericordia">
+                    </div>
+                    <div class="collage-card">
+                        <img src="Img/Frente.jpg" alt="Sede IPS Divina Misericordia">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="content-area">
+            <span class="subtitle-collage animate-fade-up">Descubre Nuestra Esencia</span>
+            <h1 class="title-collage animate-fade-up">Una Mirada a Nuestro Compromiso</h1>
+            <p class="desc-collage animate-fade-up">
+                En la IPS Divina Misericordia, nos dedicamos a brindar atención médica de calidad, centrada en ti y en tu bienestar. Descubre cómo nuestra experiencia y compromiso transforman la salud en una experiencia humana y confiable.
+            </p>
+
+            <div class="feature-grid-collage animate-stagger">
+                <div class="feature-item-collage">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#00b347" stroke-width="2">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        <path d="M12 8v8M8 12h8" />
+                    </svg>
+                    <p>Calidad y experiencia médica.</p>
+                </div>
+                <div class="feature-item-collage">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#00b347" stroke-width="2">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                        <circle cx="9" cy="7" r="4"/>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87m-4-12a4 4 0 0 1 0 7.75"/>
+                    </svg>
+                    <p>Atención humana y empática en cada paso.</p>
+                </div>
+            </div>
+            <a href="nosotros.html" class="btn-green animate-fade-up">Conócenos &nbsp; &rarr;</a>
+        </div>
+    </section>
+
+
+    <!-- BARRA DE IMPACTO -->
+    <section class="impact-bar animate-fade-up">
+        <div class="impact-container">
+            <div class="impact-item">
+                <div class="impact-icon"><i class="fas fa-user-md"></i></div>
+                <div class="impact-info">
+                    <h3><span class="contador-impacto" data-target="40">0</span>+</h3>
+                    <p>Especialistas</p>
+                </div>
+            </div>
+            <div class="impact-divider"></div>
+            <div class="impact-item">
+                <div class="impact-icon"><i class="fas fa-hospital-user"></i></div>
+                <div class="impact-info">
+                    <h3><span class="contador-impacto" data-target="15000">0</span></h3>
+                    <p>Pacientes Felices</p>
+                </div>
+            </div>
+            <div class="impact-divider"></div>
+            <div class="impact-item">
+                <div class="impact-icon"><i class="fas fa-award"></i></div>
+                <div class="impact-info">
+                    <h3><span class="contador-impacto" data-target="12">0</span></h3>
+                    <p>Años de Experiencia</p>
+                </div>
+            </div>
+            <div class="impact-divider"></div>
+            <div class="impact-item">
+                <div class="impact-icon"><i class="fas fa-handshake"></i></div>
+                <div class="impact-info">
+                    <h3><span class="contador-impacto" data-target="3">0</span></h3>
+                    <p>Colaboradores</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN WHATSAPP -->
+    <section class="wa-section-premium animate-fade">
+        <div class="abstract-bg"></div>
+        <div class="wa-premium-container">
+            <div class="wa-visual-stack">
+                <div class="wa-img-wrapper">
+                    <div class="img-holder">
+                        <img src="Img/Agente.png" alt="Atención al paciente">
+                    </div>
+                    <div class="wa-float-card">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>¿En qué podemos <br> ayudarte hoy?</span>
+                    </div>
+                </div>
+            </div>
+            <div class="wa-text-content">
+                <h2>
+                    <span class="titulo-linea-1">Conéctate <span class="box-highlight">con</span></span>
+                    <span class="titulo-linea-2">nosotros vía WhatsApp</span>
+                </h2>
+                <p class="wa-text-short">
+                    Hacemos que su acceso a la salud sea más sencillo.
+                </p>
+                <div class="wa-horario-info">
+                    <p class="wa-horario-label">Horario de atención</p>
+                    <p class="wa-horario-text">Lunes a Viernes: 7:00 a.m. - 6:00 p.m.</p>
+                    <p class="wa-horario-text">Sábados: 7:00 a.m. - 2:00 p.m.</p>
+                </div>
+                <div class="wa-contactos">
+                    <div class="wa-contacto-item">
+                        <i class="fas fa-phone wa-icon-phone"></i>
+                        <a href="tel:6056545292" class="wa-numero">605 654 5292</a>
+                    </div>
+                    <div class="wa-contacto-item">
+                        <i class="fab fa-whatsapp wa-icon-wa"></i>
+                        <a href="https://wa.me/573104439241" target="_blank" rel="noopener noreferrer" class="wa-numero">310 443 9241</a>
+                    </div>
+                </div>
+                <a href="https://wa.me/573000000000" class="btn-wa-premium">
+                    <i class="fab fa-whatsapp"></i> Iniciar Chat de Atención
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CARRUSEL EPS -->
+    <section class="eps-ticker-section">
+        <div class="ticker-wrapper">
+            <div class="eps-logo-item"><img src="Img/SaludTotal.svg" alt="Salud Total"></div>
+            <div class="eps-logo-item"><img src="Img/Sanita.svg" alt="Sanitas"></div>
+            <div class="eps-logo-item"><img src="Img/Fomag.png" alt="Fomag"></div>
+            <div class="eps-logo-item"><img src="Img/SaludTotal.svg" alt="Salud Total"></div>
+            <div class="eps-logo-item"><img src="Img/Sanita.svg" alt="Sanitas"></div>
+            <div class="eps-logo-item"><img src="Img/Fomag.png" alt="Fomag"></div>
+            <div class="eps-logo-item"><img src="Img/SaludTotal.svg" alt="Salud Total"></div>
+            <div class="eps-logo-item"><img src="Img/Sanita.svg" alt="Sanitas"></div>
+            <div class="eps-logo-item"><img src="Img/Fomag.png" alt="Fomag"></div>
+            <div class="eps-logo-item"><img src="Img/SaludTotal.svg" alt="Salud Total"></div>
+            <div class="eps-logo-item"><img src="Img/Sanita.svg" alt="Sanitas"></div>
+            <div class="eps-logo-item"><img src="Img/Fomag.png" alt="Fomag"></div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN FLUJO DE PROCESO -->
+    <section id="flujo-ips">
+        <div class="process-bg-elements">
+            <i class="fas fa-heartbeat"></i>
+            <i class="fas fa-hospital"></i>
+            <i class="fas fa-stethoscope"></i>
+            <i class="fas fa-user-md"></i>
+        </div>
+        <h2>
+            NUESTRO PROCESO
+            <span></span>
+        </h2>
+        <div class="flujo-container">
+            <svg class="flujo-svg" viewBox="0 0 1000 550">
+                <path id="path-flujo" d="M 150,120 L 850,120 C 930,120 930,380 850,380 L 150,380" />
+            </svg>
+
+            <!-- Pasos -->
+            <div class="step step-1">
+                <div class="icon-box"><i class="far fa-calendar-check fa-2x"></i></div>
+                <span class="step-label">Agendamiento</span>
+            </div>
+            <div class="step step-2">
+                <div class="icon-box"><i class="far fa-id-card fa-2x"></i></div>
+                <span class="step-label">Admisión</span>
+            </div>
+            <div class="step step-3">
+                <div class="icon-box"><i class="fas fa-user-md fa-2x"></i></div>
+                <span class="step-label">Consulta Médica</span>
+            </div>
+            <div class="step step-4">
+                <div class="icon-box"><i class="fas fa-microscope fa-2x"></i></div>
+                <span class="step-label">Apoyo Diagnóstico</span>
+            </div>
+            <div class="step step-5">
+                <div class="icon-box"><i class="fas fa-file-invoice-dollar fa-2x"></i></div>
+                <span class="step-label">Facturación</span>
+            </div>
+            <div class="step step-6">
+                <div class="icon-box"><i class="fas fa-file-medical fa-2x"></i></div>
+                <span class="step-label">Entrega de Historia Clínica</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN PREMIUM BLOBS -->
+    <section class="premium-section animate-fade">
+        <div class="bg-dots">
+            <i class="fas fa-plus" style="top: 8%; left: 3%; font-size: 22px;"></i>
+            <i class="fas fa-pills" style="top: 12%; left: 22%; font-size: 20px;"></i>
+            <i class="fas fa-thermometer-half" style="top: 6%; left: 42%; font-size: 24px;"></i>
+            <i class="fas fa-heart" style="top: 10%; left: 62%; font-size: 21px;"></i>
+            <i class="fas fa-tooth" style="top: 15%; left: 82%; font-size: 22px;"></i>
+            <i class="fas fa-lungs" style="top: 28%; left: 8%; font-size: 23px;"></i>
+            <i class="fas fa-band-aid" style="top: 32%; left: 28%; font-size: 20px;"></i>
+            <i class="fas fa-head-side-mask" style="top: 30%; left: 48%; font-size: 22px;"></i>
+            <i class="fas fa-hand-holding-medical" style="top: 35%; left: 68%; font-size: 21px;"></i>
+            <i class="fas fa-syringe" style="top: 38%; left: 88%; font-size: 20px;"></i>
+            <i class="fas fa-flask" style="top: 52%; left: 6%; font-size: 22px;"></i>
+            <i class="fas fa-stethoscope" style="top: 58%; left: 26%; font-size: 24px;"></i>
+            <i class="fas fa-heartbeat" style="top: 56%; left: 46%; font-size: 21px;"></i>
+            <i class="fas fa-hospital" style="top: 60%; left: 66%; font-size: 22px;"></i>
+            <i class="fas fa-user-md" style="top: 63%; left: 86%; font-size: 20px;"></i>
+            <i class="fas fa-capsules" style="top: 73%; left: 10%; font-size: 21px;"></i>
+            <i class="fas fa-plus" style="top: 76%; left: 32%; font-size: 22px;"></i>
+            <i class="fas fa-thermometer-half" style="top: 78%; left: 52%; font-size: 23px;"></i>
+            <i class="fas fa-heart" style="top: 80%; left: 72%; font-size: 20px;"></i>
+            <i class="fas fa-band-aid" style="top: 83%; left: 90%; font-size: 21px;"></i>
+            <i class="fas fa-procedures" style="top: 20%; left: 15%; font-size: 19px;"></i>
+            <i class="fas fa-x-ray" style="top: 45%; left: 15%; font-size: 20px;"></i>
+            <i class="fas fa-notes-medical" style="top: 48%; left: 55%; font-size: 19px;"></i>
+            <i class="fas fa-allergies" style="top: 25%; left: 75%; font-size: 18px;"></i>
+        </div>
+        <div class="main-wrapper-blobs">
+            <a href="lineas-atencion.html" class="feature-item-blob" style="text-decoration: none; color: inherit;">
+                <div class="icon-container-blob pink"><i class="fas fa-phone fa-2x"></i></div>
+                <div class="text-content"><h3>Líneas de Atención</h3><p>Comunicación directa las 24 horas del día.</p></div>
+            </a>
+            <a href="atencion-usuario.html" class="feature-item-blob" style="text-decoration: none; color: inherit;">
+                <div class="icon-container-blob purple"><i class="fas fa-user-md fa-2x"></i></div>
+                <div class="text-content"><h3>Atención al Usuario</h3><p>Servicios personalizados centrados en el bienestar.</p></div>
+            </a>
+            <a href="cuota-moderadora.html" class="feature-item-blob" style="text-decoration: none; color: inherit;">
+                <div class="icon-container-blob orange"><i class="fas fa-file-invoice-dollar fa-2x"></i></div>
+                <div class="text-content"><h3>Cuota Moderadora</h3><p>Transparencia total en tus trámites.</p></div>
+            </a>
+        </div>
+    </section>
+
+
+<footer class="slim-footer">
+    <div class="footer-wrapper">
+        
+        <!-- Tarjeta de Acción -->
+        <div class="footer-top-card">
+            <div class="cta-text">
+                <h2>¿Listo para agendar su cita médica?</h2>
+                <p>Brindamos soluciones integrales con tecnología y sentido humano.</p>
+            </div>
+            <a href="https://wa.me/573232860627" target="_blank" rel="noopener noreferrer" class="btn-footer-cta">Agendar Cita <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Layout Principal -->
+        <div class="footer-main-layout">
+            
+            <div class="logo-contact-side">
+                <img src="Img/ips.png" alt="IPS Divina Misericordia">
+                
+                <div class="info-details">
+                    <div class="contact-item">
+                        <strong>Dirección</strong>
+                        <p> Calle 17 #19-54, Barrio La Lucha, Sincelejo</p>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Teléfonos</strong>
+                        <p><a href="tel:3232860627">3232860627</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Quejas y Reclamos</strong>
+                        <p><a href="ipsdivininamisericordia@gmail.com">ipsdivininamisericordia@gmail.com</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-section">
+                <span class="footer-title">Explorar</span>
+                <ul class="link-list">
+                    <li><a href="nosotros.html">Sobre Nosotros</a></li>
+                    <li><a href="especialidades.html">Especialidades</a></li>
+                    <li><a href="sedes.html">Nuestra Sede</a></li>
+                    <li><a href="#" onclick="generarPDFEticaCumplimiento(); return false;">Ética y Cumplimiento</a></li>
+                    <li><a href="trabaja-con-nosotros.html">Trabaja con Nosotros</a></li>
+                </ul>
+            </div>
+
+            <div class="trust-section">
+                <a href="https://www.minsalud.gov.co" target="_blank" rel="noopener noreferrer">
+                    <img src="Img/Supersalud.png" alt="Superintendencia de Salud" class="logo-free-min" style="height: 85px; width: auto; filter: none; opacity: 1; display: block; margin: 10px auto 0 auto;">
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Sección de Cierre -->
+        <div class="footer-bottom-container">
+            
+            <div class="copy-social-row">
+                <!-- Copyright Izquierda -->
+                <div class="copyright-text">
+                    © 2026 IPS Divina Misericordia | Todos los derechos reservados
+                </div>
+
+                <!-- Redes Sociales Derecha (Iconos Corregidos) -->
+                <div class="social-pills">
+                    <a href="https://web.facebook.com/profile.php?id=61553707814908" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/ipsdivinamisericordia/?hl=es" target="_blank" rel="noopener noreferrer" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://wa.me/573232860627" target="_blank" rel="noopener noreferrer" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+                </div>
+            </div>
+            <hr>
+            <!-- Créditos y Legales Centro Inferior -->
+            <div class="centered-credits">
+                <div class="dev-by">Diseñado y desarrollado por <a href="https://www.instagram.com/frankbaldovino03/?hl=es" target="_blank" rel="noopener noreferrer"><strong>ING Franklin Baldovino</strong></a></div>
+                <div class="legal-row">
+                    <a href="#">Política de Privacidad</a>
+                    <span class="divider">/</span>
+                    <a href="#">Términos y Condiciones</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+    <!-- Botón WhatsApp Flotante -->
+    <a href="https://wa.me/573232860627" target="_blank" rel="noopener noreferrer" class="whatsapp-float" title="Contáctanos por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="js/scroll-animations.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/etica-cumplimiento-pdf.js"></script>
+</body>
+</html>

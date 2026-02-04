@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabaja con Nosotros | IPS Divina Misericordia</title>
+    <link rel="shortcut icon" href="Img/ips.png" type="image/x-icon">
+    <link rel="stylesheet" href="Img/Favicon.png">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Estilos CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/trabaja-con-nosotros.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+    <!-- CABECERA -->
+    <header id="main-nav">
+        <nav class="nav-pill">
+            <div class="logo-box">
+                <a href="index.html" style="display: block;">
+                <img src="Img/ips.png" alt="IPS Divina Misericordia">
+                </a>
+            </div>
+            <a href="https://wa.me/573232860627" target="_blank" rel="noopener noreferrer" class="btn-cta nav-cta-btn">Agendar Cita</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li class="nav-item"><a href="index.html">Inicio</a></li>
+                <li class="nav-item"><a href="nosotros.html">Nosotros</a></li>
+                <li class="nav-item"><a href="especialidades.html">Especialidades</a></li>
+                <li class="nav-item"><a href="sedes.html">Sede</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="trabaja-hero">
+        <div class="trabaja-hero-container">
+            <h1 class="trabaja-hero-title">Trabaja con Nosotros</h1>
+            <p class="trabaja-hero-subtitle">Únete a nuestro equipo de profesionales comprometidos con la excelencia en salud</p>
+        </div>
+    </section>
+
+    <!-- SECCIÓN FORMULARIO -->
+    <section class="trabaja-section">
+        <div class="trabaja-container">
+            <div class="trabaja-intro animate-fade-up">
+                <h2>Formulario de Postulación</h2>
+                <p>
+                    En IPS Divina Misericordia buscamos profesionales comprometidos con la excelencia médica 
+                    y el servicio humanizado. Si deseas formar parte de nuestro equipo, completa el siguiente formulario.
+                </p>
+            </div>
+
+            <form class="formulario-trabajo animate-fade-up" id="formularioTrabajo" action="#" method="POST" enctype="multipart/form-data">
+                <!-- Información Personal -->
+                <h3 style="font-family: var(--font-title); color: var(--azul-primario); margin-bottom: 25px; font-size: 1.8rem; border-bottom: 2px solid #e0e0e0; padding-bottom: 15px;">
+                    Información Personal
+                </h3>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="nombres" class="required">Nombres Completos</label>
+                        <input type="text" id="nombres" name="nombres" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="apellidos" class="required">Apellidos Completos</label>
+                        <input type="text" id="apellidos" name="apellidos" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="tipoDocumento" class="required">Tipo de Documento</label>
+                        <select id="tipoDocumento" name="tipoDocumento" required>
+                            <option value="">Seleccione...</option>
+                            <option value="cedula">Cédula de Ciudadanía</option>
+                            <option value="cedula_extranjeria">Cédula de Extranjería</option>
+                            <option value="pasaporte">Pasaporte</option>
+                            <option value="tarjeta_identidad">Tarjeta de Identidad</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="numeroDocumento" class="required">Número de Documento</label>
+                        <input type="text" id="numeroDocumento" name="numeroDocumento" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="fechaNacimiento" class="required">Fecha de Nacimiento</label>
+                        <input type="date" id="fechaNacimiento" name="fechaNacimiento" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lugarNacimiento" class="required">Lugar de Nacimiento</label>
+                        <input type="text" id="lugarNacimiento" name="lugarNacimiento" placeholder="Ciudad, Departamento" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="estadoCivil" class="required">Estado Civil</label>
+                        <select id="estadoCivil" name="estadoCivil" required>
+                            <option value="">Seleccione...</option>
+                            <option value="soltero">Soltero(a)</option>
+                            <option value="casado">Casado(a)</option>
+                            <option value="union_libre">Unión Libre</option>
+                            <option value="divorciado">Divorciado(a)</option>
+                            <option value="viudo">Viudo(a)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="genero" class="required">Género</label>
+                        <select id="genero" name="genero" required>
+                            <option value="">Seleccione...</option>
+                            <option value="masculino">Masculino</option>
+                            <option value="femenino">Femenino</option>
+                            <option value="otro">Otro</option>
+                            <option value="prefiero_no_decir">Prefiero no decir</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Información de Contacto -->
+                <h3 style="font-family: var(--font-title); color: var(--azul-primario); margin: 40px 0 25px 0; font-size: 1.8rem; border-bottom: 2px solid #e0e0e0; padding-bottom: 15px;">
+                    Información de Contacto
+                </h3>
+
+                <div class="form-group">
+                    <label for="direccion" class="required">Dirección de Residencia</label>
+                    <input type="text" id="direccion" name="direccion" placeholder="Calle, Número, Barrio, Ciudad" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="telefono" class="required">Teléfono Fijo</label>
+                        <input type="tel" id="telefono" name="telefono" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="celular" class="required">Teléfono Celular</label>
+                        <input type="tel" id="celular" name="celular" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email" class="required">Correo Electrónico</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="emailConfirmacion" class="required">Confirmar Correo Electrónico</label>
+                        <input type="email" id="emailConfirmacion" name="emailConfirmacion" required>
+                    </div>
+                </div>
+
+                <!-- Información Académica y Profesional -->
+                <h3 style="font-family: var(--font-title); color: var(--azul-primario); margin: 40px 0 25px 0; font-size: 1.8rem; border-bottom: 2px solid #e0e0e0; padding-bottom: 15px;">
+                    Información Académica y Profesional
+                </h3>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="profesion" class="required">Profesión</label>
+                        <input type="text" id="profesion" name="profesion" placeholder="Ej: Médico, Enfermero, Administrador" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="especialidad">Especialidad (si aplica)</label>
+                        <input type="text" id="especialidad" name="especialidad" placeholder="Ej: Medicina Interna, Pediatría">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="universidad" class="required">Universidad o Institución</label>
+                        <input type="text" id="universidad" name="universidad" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="anoGraduacion" class="required">Año de Graduación</label>
+                        <input type="text" id="anoGraduacion" name="anoGraduacion" placeholder="Ej: 2020" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="registroProfesional" class="required">Número de Registro Profesional</label>
+                    <input type="text" id="registroProfesional" name="registroProfesional" placeholder="Ej: REPS-12345" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="experiencia">Experiencia Laboral</label>
+                    <textarea id="experiencia" name="experiencia" placeholder="Describe tu experiencia laboral relevante, incluyendo cargos, instituciones y años de experiencia..."></textarea>
+                </div>
+
+                <!-- Información Adicional -->
+                <h3 style="font-family: var(--font-title); color: var(--azul-primario); margin: 40px 0 25px 0; font-size: 1.8rem; border-bottom: 2px solid #e0e0e0; padding-bottom: 15px;">
+                    Información Adicional
+                </h3>
+
+                <div class="form-group">
+                    <label for="cargoInteres" class="required">Cargo de Interés</label>
+                    <select id="cargoInteres" name="cargoInteres" required>
+                        <option value="">Seleccione...</option>
+                        <option value="medico_general">Médico General</option>
+                        <option value="medico_especialista">Médico Especialista</option>
+                        <option value="enfermero">Enfermero(a)</option>
+                        <option value="auxiliar_enfermeria">Auxiliar de Enfermería</option>
+                        <option value="administrativo">Personal Administrativo</option>
+                        <option value="recepcionista">Recepcionista</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="disponibilidad" class="required">Disponibilidad</label>
+                    <select id="disponibilidad" name="disponibilidad" required>
+                        <option value="">Seleccione...</option>
+                        <option value="tiempo_completo">Tiempo Completo</option>
+                        <option value="medio_tiempo">Medio Tiempo</option>
+                        <option value="por_horas">Por Horas</option>
+                        <option value="turnos">Turnos</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="referencias">Referencias Laborales</label>
+                    <textarea id="referencias" name="referencias" placeholder="Nombre, cargo, institución y teléfono de contacto de al menos 2 referencias laborales..."></textarea>
+                </div>
+
+                <!-- Documentos Adjuntos -->
+                <h3 style="font-family: var(--font-title); color: var(--azul-primario); margin: 40px 0 25px 0; font-size: 1.8rem; border-bottom: 2px solid #e0e0e0; padding-bottom: 15px;">
+                    Documentos Adjuntos
+                </h3>
+
+                <div class="form-row">
+                    <div class="form-group file-upload">
+                        <label for="hojaVida" class="required">Hoja de Vida (PDF)</label>
+                        <label for="hojaVida" class="file-upload-label">
+                            <i class="fas fa-file-pdf"></i>
+                            <span id="hojaVidaText">Seleccionar archivo PDF</span>
+                        </label>
+                        <input type="file" id="hojaVida" name="hojaVida" accept=".pdf" required>
+                        <div class="file-name" id="hojaVidaName"></div>
+                    </div>
+                    <div class="form-group file-upload">
+                        <label for="documentos">Documentos Adicionales (PDF, JPG, PNG)</label>
+                        <label for="documentos" class="file-upload-label">
+                            <i class="fas fa-file-upload"></i>
+                            <span id="documentosText">Seleccionar archivos (opcional)</span>
+                        </label>
+                        <input type="file" id="documentos" name="documentos" accept=".pdf,.jpg,.jpeg,.png" multiple>
+                        <div class="file-name" id="documentosName"></div>
+                    </div>
+                </div>
+
+                <div class="required-note">
+                    <span>*</span> Campos obligatorios
+                </div>
+
+                <button type="submit" class="btn-submit">
+                    <i class="fas fa-paper-plane"></i> Enviar Solicitud
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="slim-footer">
+    <div class="footer-wrapper">
+        
+        <!-- Tarjeta de Acción -->
+        <div class="footer-top-card">
+            <div class="cta-text">
+                <h2>¿Listo para agendar su cita médica?</h2>
+                <p>Brindamos soluciones integrales con tecnología y sentido humano.</p>
+            </div>
+            <a href="https://wa.me/573232860627" target="_blank" rel="noopener noreferrer" class="btn-footer-cta">Agendar Cita <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Layout Principal -->
+        <div class="footer-main-layout">
+            
+            <div class="logo-contact-side">
+                <img src="Img/ips.png" alt="IPS Divina Misericordia">
+                
+                <div class="info-details">
+                    <div class="contact-item">
+                        <strong>Dirección</strong>
+                        <p> Calle 17 #19-54, Barrio La Lucha, Sincelejo</p>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Teléfonos</strong>
+                        <p><a href="tel:3232860627">3232860627</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Quejas y Reclamos</strong>
+                        <p><a href="ipsdivininamisericordia@gmail.com">ipsdivininamisericordia@gmail.com</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-section">
+                <span class="footer-title">Explorar</span>
+                <ul class="link-list">
+                    <li><a href="nosotros.html">Sobre Nosotros</a></li>
+                    <li><a href="#">Especialidades</a></li>
+                    <li><a href="sedes.html">Nuestra Sede</a></li>
+                    <li><a href="#" onclick="generarPDFEticaCumplimiento(); return false;">Ética y Cumplimiento</a></li>
+                    <li><a href="trabaja-con-nosotros.html">Trabaja con Nosotros</a></li>
+                </ul>
+            </div>
+
+            <div class="trust-section">
+                <a href="https://www.minsalud.gov.co" target="_blank" rel="noopener noreferrer">
+                    <img src="Img/Supersalud.png" alt="Superintendencia de Salud" class="logo-free-min" style="height: 85px; width: auto; filter: none; opacity: 1; display: block; margin: 10px auto 0 auto;">
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Sección de Cierre -->
+        <div class="footer-bottom-container">
+            
+            <div class="copy-social-row">
+                <!-- Copyright Izquierda -->
+                <div class="copyright-text">
+                    © 2026 IPS Divina Misericordia | Todos los derechos reservados
+                </div>
+
+                <!-- Redes Sociales Derecha (Iconos Corregidos) -->
+                <div class="social-pills">
+                    <a href="https://web.facebook.com/profile.php?id=61553707814908" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/ipsdivinamisericordia/?hl=es" target="_blank" rel="noopener noreferrer" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://wa.me/573232860627" target="_blank" rel="noopener noreferrer" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    
+                </div>
+            </div>
+            <hr>
+            <!-- Créditos y Legales Centro Inferior -->
+            <div class="centered-credits">
+                <div class="dev-by">Diseñado y desarrollado por <a href="https://www.instagram.com/frankbaldovino03/?hl=es" target="_blank" rel="noopener noreferrer"><strong>ING Franklin Baldovino</strong></a></div>
+                <div class="legal-row">
+                    <a href="#">Política de Privacidad</a>
+                    <span class="divider">/</span>
+                    <a href="#">Términos y Condiciones</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+    <!-- Botón WhatsApp Flotante -->
+    <a href="https://wa.me/573232860627" target="_blank" rel="noopener noreferrer" class="whatsapp-float" title="Contáctanos por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Modal de Alerta Personalizado -->
+    <div class="custom-alert-overlay" id="customAlert">
+        <div class="custom-alert" id="alertContent">
+            <div class="custom-alert-icon">
+                <i class="fas fa-check"></i>
+            </div>
+            <h3 class="custom-alert-title" id="alertTitle">¡Éxito!</h3>
+            <p class="custom-alert-message" id="alertMessage">Tu solicitud ha sido enviada correctamente.</p>
+            <button class="custom-alert-button" id="alertButton">Aceptar</button>
+        </div>
+    </div>
+
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="js/etica-cumplimiento-pdf.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/trabaja-con-nosotros.js"></script>
+    <script src="js/scroll-animations.js"></script>
+</body>
+</html>

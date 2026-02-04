@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atención al Usuario | IPS Divina Misericordia</title>
+    <link rel="shortcut icon" href="Img/ips.png" type="image/x-icon">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Estilos CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/atencion-usuario.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+    <!-- CABECERA -->
+    <header id="main-nav">
+        <nav class="nav-pill">
+            <div class="logo-box">
+                <a href="index.html" style="display: block;">
+                <img src="Img/ips.png" alt="IPS Divina Misericordia">
+                </a>
+            </div>
+            <a href="https://wa.me/573232860627" target="_blank" rel="noopener noreferrer" class="btn-cta nav-cta-btn">Agendar Cita</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li class="nav-item"><a href="index.html">Inicio</a></li>
+                <li class="nav-item"><a href="nosotros.html">Nosotros</a></li>
+                <li class="nav-item"><a href="especialidades.html">Especialidades</a></li>
+                <li class="nav-item"><a href="sedes.html">Sede</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- SECCIÓN HERO -->
+    <section class="atencion-hero-section">
+        <div class="atencion-hero-container">
+            <div class="atencion-hero-grid">
+                <div class="atencion-hero-content animate-fade-left">
+                    <h1 class="atencion-hero-title">Atención al Usuario</h1>
+                    <p class="atencion-hero-text">
+                        En IPS Divina Misericordia nos comprometemos a brindarte un servicio de atención al usuario 
+                        excepcional. Nuestro equipo está disponible para ayudarte con cualquier consulta, orientación 
+                        o información que necesites sobre nuestros servicios médicos.
+                    </p>
+                    <div class="atencion-hero-cta">
+                        <a href="https://wa.me/573232860627" target="_blank" rel="noopener noreferrer" class="btn-hero-wa">
+                            <i class="fab fa-whatsapp"></i> Contactar por WhatsApp
+                        </a>
+                    </div>
+                </div>
+                <div class="atencion-hero-image animate-fade-right">
+                    <div class="atencion-hero-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1f?auto=format&fit=crop&w=800" alt="Atención al usuario">
+                        <div class="atencion-hero-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN HORARIOS -->
+    <section class="atencion-horarios-section">
+        <div class="atencion-container">
+            <h2 class="atencion-section-title animate-fade-up">Horarios de Atención</h2>
+            <div class="atencion-horarios-grid">
+                <div class="atencion-horario-card animate-scale">
+                    <div class="atencion-horario-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="atencion-horario-title">Atención Presencial</h3>
+                    <div class="atencion-horario-content">
+                        <div class="atencion-horario-item">
+                            <span class="atencion-horario-dia">Lunes a Viernes</span>
+                            <span class="atencion-horario-hora">7:00 a.m. - 6:00 p.m.</span>
+                        </div>
+                        <div class="atencion-horario-item">
+                            <span class="atencion-horario-dia">Sábados</span>
+                            <span class="atencion-horario-hora">7:00 a.m. - 2:00 p.m.</span>
+                        </div>
+                        <div class="atencion-horario-item">
+                            <span class="atencion-horario-dia">Domingos y Festivos</span>
+                            <span class="atencion-horario-hora">Cerrado</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="atencion-horario-card animate-scale animate-delay-1">
+                    <div class="atencion-horario-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3 class="atencion-horario-title">Atención Virtual</h3>
+                    <div class="atencion-horario-content">
+                        <div class="atencion-horario-item">
+                            <span class="atencion-horario-dia">Lunes a Viernes</span>
+                            <span class="atencion-horario-hora">7:00 a.m. - 6:00 p.m.</span>
+                        </div>
+                        <div class="atencion-horario-item">
+                            <span class="atencion-horario-dia">Sábados</span>
+                            <span class="atencion-horario-hora">7:00 a.m. - 2:00 p.m.</span>
+                        </div>
+                        <div class="atencion-horario-item">
+                            <span class="atencion-horario-dia">Domingos y Festivos</span>
+                            <span class="atencion-horario-hora">Cerrado</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN CONTACTOS -->
+    <section class="atencion-contactos-section">
+        <div class="atencion-container">
+            <h2 class="atencion-section-title animate-fade-up">Canales de Contacto</h2>
+            <div class="atencion-contactos-grid animate-stagger">
+                <div class="atencion-contacto-card">
+                    <div class="atencion-contacto-icon phone">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <h3 class="atencion-contacto-title">Teléfono</h3>
+                    <p class="atencion-contacto-text">Llámanos directamente a nuestra línea de atención</p>
+                    <a href="tel:3232860627" class="atencion-contacto-link">323 286 0627</a>
+                </div>
+                <div class="atencion-contacto-card">
+                    <div class="atencion-contacto-icon whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3 class="atencion-contacto-title">WhatsApp</h3>
+                    <p class="atencion-contacto-text">Escríbenos y te responderemos lo antes posible</p>
+                    <a href="https://wa.me/573232860627" target="_blank" rel="noopener noreferrer" class="atencion-contacto-link">+57 323 286 0627</a>
+                </div>
+                <div class="atencion-contacto-card">
+                    <div class="atencion-contacto-icon email">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3 class="atencion-contacto-title">Correo Electrónico</h3>
+                    <p class="atencion-contacto-text">Envía tus consultas o solicitudes por email</p>
+                    <a href="mailto:ipsdivininamisericordia@gmail.com" class="atencion-contacto-link">ipsdivininamisericordia@gmail.com</a>
+                </div>
+                <div class="atencion-contacto-card">
+                    <div class="atencion-contacto-icon location">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3 class="atencion-contacto-title">Dirección</h3>
+                    <p class="atencion-contacto-text">Visítanos en nuestra sede principal</p>
+                    <span class="atencion-contacto-link">Calle 17 #19-54, Barrio La Lucha, Sincelejo, Sucre</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN SERVICIOS -->
+    <section class="atencion-servicios-section">
+        <div class="atencion-container">
+            <h2 class="atencion-section-title animate-fade-up">Servicios de Atención al Usuario</h2>
+            <div class="atencion-servicios-grid">
+                <div class="atencion-servicio-item animate-fade-up animate-delay-1">
+                    <div class="atencion-servicio-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3 class="atencion-servicio-title">Agendamiento de Citas</h3>
+                    <p class="atencion-servicio-text">
+                        Programa tus consultas médicas con nuestros especialistas de manera fácil y rápida.
+                    </p>
+                </div>
+                <div class="atencion-servicio-item animate-fade-up animate-delay-2">
+                    <div class="atencion-servicio-icon">
+                        <i class="fas fa-info-circle"></i>
+                    </div>
+                    <h3 class="atencion-servicio-title">Información de Servicios</h3>
+                    <p class="atencion-servicio-text">
+                        Conoce todos nuestros servicios médicos, especialidades y procedimientos disponibles.
+                    </p>
+                </div>
+                <div class="atencion-servicio-item animate-fade-up animate-delay-3">
+                    <div class="atencion-servicio-icon">
+                        <i class="fas fa-file-medical"></i>
+                    </div>
+                    <h3 class="atencion-servicio-title">Gestión de Trámites</h3>
+                    <p class="atencion-servicio-text">
+                        Solicita autorizaciones, certificados y otros documentos médicos que necesites.
+                    </p>
+                </div>
+                <div class="atencion-servicio-item animate-fade-up animate-delay-4">
+                    <div class="atencion-servicio-icon">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <h3 class="atencion-servicio-title">Afiliación y Autorizaciones</h3>
+                    <p class="atencion-servicio-text">
+                        Obtén información sobre tu afiliación, cobertura y autorizaciones de servicios.
+                    </p>
+                </div>
+                <div class="atencion-servicio-item animate-fade-up animate-delay-5">
+                    <div class="atencion-servicio-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3 class="atencion-servicio-title">Quejas y Reclamos</h3>
+                    <p class="atencion-servicio-text">
+                        Presenta tus sugerencias, quejas o reclamos. Tu opinión es importante para nosotros.
+                    </p>
+                </div>
+                <div class="atencion-servicio-item animate-fade-up animate-delay-5">
+                    <div class="atencion-servicio-icon">
+                        <i class="fas fa-question-circle"></i>
+                    </div>
+                    <h3 class="atencion-servicio-title">Orientación y Asesoría</h3>
+                    <p class="atencion-servicio-text">
+                        Recibe orientación personalizada sobre nuestros procesos y servicios de salud.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN QUEJAS Y RECLAMOS -->
+    <section class="atencion-quejas-section">
+        <div class="atencion-container">
+            <div class="atencion-quejas-grid">
+                <div class="atencion-quejas-content animate-fade-right">
+                    <h2 class="atencion-section-title">Quejas y Reclamos</h2>
+                    <p class="atencion-quejas-text">
+                        En IPS Divina Misericordia valoramos tus comentarios y trabajamos constantemente para 
+                        mejorar nuestros servicios. Si tienes alguna queja, reclamo o sugerencia, no dudes en 
+                        contactarnos.
+                    </p>
+                    <div class="atencion-quejas-info">
+                        <div class="atencion-quejas-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <strong>Correo Electrónico</strong>
+                                <p><a href="mailto:ipsdivininamisericordia@gmail.com">ipsdivininamisericordia@gmail.com</a></p>
+                            </div>
+                        </div>
+                        <div class="atencion-quejas-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <strong>Tiempo de Respuesta</strong>
+                                <p>Máximo 5 días hábiles</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="atencion-quejas-image animate-fade-left">
+                    <div class="atencion-quejas-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800" alt="Quejas y reclamos">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN MAPA -->
+    <section class="atencion-mapa-section">
+        <div class="atencion-container">
+            <h2 class="atencion-section-title animate-fade-up">¿Cómo Llegar?</h2>
+            <p class="atencion-mapa-subtitle animate-fade-up animate-delay-1">
+                Encuéntranos en nuestra sede principal en Sincelejo
+            </p>
+            <div class="atencion-mapa-wrapper animate-scale animate-delay-2">
+                <iframe 
+                    src="https://www.google.com/maps?q=IPS+Divina+Misericordia,+Calle+17+%2319-54,+Barrio+La+Lucha,+Sincelejo,+Sucre&output=embed&hl=es" 
+                    width="100%" 
+                    height="450" 
+                    style="border:0; border-radius: 15px;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+            <div class="atencion-mapa-acciones animate-fade-up animate-delay-3">
+                <a href="https://maps.app.goo.gl/9HBMDbaApCtsPgrd9" 
+                   target="_blank" 
+                   rel="noopener noreferrer" 
+                   class="btn-mapa">
+                    <i class="fas fa-directions"></i> Abrir en Google Maps
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN PREMIUM BLOBS -->
+    <section class="premium-section animate-fade">
+        <div class="bg-dots">
+            <i class="fas fa-plus" style="top: 8%; left: 3%; font-size: 22px;"></i>
+            <i class="fas fa-pills" style="top: 12%; left: 22%; font-size: 20px;"></i>
+            <i class="fas fa-thermometer-half" style="top: 6%; left: 42%; font-size: 24px;"></i>
+            <i class="fas fa-heart" style="top: 10%; left: 62%; font-size: 21px;"></i>
+            <i class="fas fa-tooth" style="top: 15%; left: 82%; font-size: 22px;"></i>
+            <i class="fas fa-lungs" style="top: 28%; left: 8%; font-size: 23px;"></i>
+            <i class="fas fa-band-aid" style="top: 32%; left: 28%; font-size: 20px;"></i>
+            <i class="fas fa-head-side-mask" style="top: 30%; left: 48%; font-size: 22px;"></i>
+            <i class="fas fa-hand-holding-medical" style="top: 35%; left: 68%; font-size: 21px;"></i>
+            <i class="fas fa-syringe" style="top: 38%; left: 88%; font-size: 20px;"></i>
+            <i class="fas fa-flask" style="top: 52%; left: 6%; font-size: 22px;"></i>
+            <i class="fas fa-stethoscope" style="top: 58%; left: 26%; font-size: 24px;"></i>
+            <i class="fas fa-heartbeat" style="top: 56%; left: 46%; font-size: 21px;"></i>
+            <i class="fas fa-hospital" style="top: 60%; left: 66%; font-size: 22px;"></i>
+            <i class="fas fa-user-md" style="top: 63%; left: 86%; font-size: 20px;"></i>
+            <i class="fas fa-capsules" style="top: 73%; left: 10%; font-size: 21px;"></i>
+            <i class="fas fa-plus" style="top: 76%; left: 32%; font-size: 22px;"></i>
+            <i class="fas fa-thermometer-half" style="top: 78%; left: 52%; font-size: 23px;"></i>
+            <i class="fas fa-heart" style="top: 80%; left: 72%; font-size: 20px;"></i>
+            <i class="fas fa-band-aid" style="top: 83%; left: 90%; font-size: 21px;"></i>
+            <i class="fas fa-procedures" style="top: 20%; left: 15%; font-size: 19px;"></i>
+            <i class="fas fa-x-ray" style="top: 45%; left: 15%; font-size: 20px;"></i>
+            <i class="fas fa-notes-medical" style="top: 48%; left: 55%; font-size: 19px;"></i>
+            <i class="fas fa-allergies" style="top: 25%; left: 75%; font-size: 18px;"></i>
+        </div>
+        <div class="main-wrapper-blobs">
+            <a href="lineas-atencion.html" class="feature-item-blob" style="text-decoration: none; color: inherit;">
+                <div class="icon-container-blob pink"><i class="fas fa-phone fa-2x"></i></div>
+                <div class="text-content"><h3>Líneas de Atención</h3><p>Comunicación directa las 24 horas del día.</p></div>
+            </a>
+            <a href="atencion-usuario.html" class="feature-item-blob" style="text-decoration: none; color: inherit;">
+                <div class="icon-container-blob purple"><i class="fas fa-user-md fa-2x"></i></div>
+                <div class="text-content"><h3>Atención al Usuario</h3><p>Servicios personalizados centrados en el bienestar.</p></div>
+            </a>
+            <a href="cuota-moderadora.html" class="feature-item-blob" style="text-decoration: none; color: inherit;">
+                <div class="icon-container-blob orange"><i class="fas fa-file-invoice-dollar fa-2x"></i></div>
+                <div class="text-content"><h3>Cuota Moderadora</h3><p>Transparencia total en tus trámites.</p></div>
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="slim-footer">
+    <div class="footer-wrapper">
+        
+        <!-- Tarjeta de Acción -->
+        <div class="footer-top-card">
+            <div class="cta-text">
+                <h2>¿Listo para agendar su cita médica?</h2>
+                <p>Brindamos soluciones integrales con tecnología y sentido humano.</p>
+            </div>
+            <a href="https://wa.me/573232860627" target="_blank" rel="noopener noreferrer" class="btn-footer-cta">Agendar Cita <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Layout Principal -->
+        <div class="footer-main-layout">
+            
+            <div class="logo-contact-side">
+                <img src="Img/ips.png" alt="IPS Divina Misericordia">
+                
+                <div class="info-details">
+                    <div class="contact-item">
+                        <strong>Dirección</strong>
+                        <p> Calle 17 #19-54, Barrio La Lucha, Sincelejo</p>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Teléfonos</strong>
+                        <p><a href="tel:3232860627">3232860627</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Quejas y Reclamos</strong>
+                        <p><a href="ipsdivininamisericordia@gmail.com">ipsdivininamisericordia@gmail.com</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-section">
+                <span class="footer-title">Explorar</span>
+                <ul class="link-list">
+                    <li><a href="nosotros.html">Sobre Nosotros</a></li>
+                    <li><a href="#">Especialidades</a></li>
+                    <li><a href="sedes.html">Nuestra Sede</a></li>
+                    <li><a href="#" onclick="generarPDFEticaCumplimiento(); return false;">Ética y Cumplimiento</a></li>
+                    <li><a href="trabaja-con-nosotros.html">Trabaja con Nosotros</a></li>
+                </ul>
+            </div>
+
+            <div class="trust-section">
+                <a href="https://www.minsalud.gov.co" target="_blank" rel="noopener noreferrer">
+                    <img src="Img/Supersalud.png" alt="Superintendencia de Salud" class="logo-free-min" style="height: 85px; width: auto; filter: none; opacity: 1; display: block; margin: 10px auto 0 auto;">
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Sección de Cierre -->
+        <div class="footer-bottom-container">
+            
+            <div class="copy-social-row">
+                <!-- Copyright Izquierda -->
+                <div class="copyright-text">
+                    © 2026 IPS Divina Misericordia | Todos los derechos reservados
+                </div>
+
+                <!-- Redes Sociales Derecha (Iconos Corregidos) -->
+                <div class="social-pills">
+                    <a href="https://web.facebook.com/profile.php?id=61553707814908" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/ipsdivinamisericordia/?hl=es" target="_blank" rel="noopener noreferrer" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://wa.me/573232860627" target="_blank" rel="noopener noreferrer" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                   
+                </div>
+            </div>
+            <hr>
+            <!-- Créditos y Legales Centro Inferior -->
+            <div class="centered-credits">
+                <div class="dev-by">Diseñado y desarrollado por <a href="https://www.instagram.com/frankbaldovino03/?hl=es" target="_blank" rel="noopener noreferrer"><strong>ING Franklin Baldovino</strong></a></div>
+                <div class="legal-row">
+                    <a href="#">Política de Privacidad</a>
+                    <span class="divider">/</span>
+                    <a href="#">Términos y Condiciones</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+    <!-- Botón WhatsApp Flotante -->
+    <a href="https://wa.me/573232860627" target="_blank" rel="noopener noreferrer" class="whatsapp-float" title="Contáctanos por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/scroll-animations.js"></script>
+    <script src="js/etica-cumplimiento-pdf.js"></script>
+</body>
+</html>
